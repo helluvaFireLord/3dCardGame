@@ -1,0 +1,720 @@
+/* ==================== БАЗОВЫЕ СТИЛИ ==================== */
+
+.root {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background-color: rgba(15, 25, 20, 1);
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ==================== МЕНЮ OVERLAY ==================== */
+
+.menu-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.menu-container {
+    width: 520px;
+    max-width: 90%;
+    background-color: rgba(30, 40, 35, 0.98);
+    border-radius: 16px;
+    padding: 40px;
+    border-width: 2px;
+    border-color: rgba(62, 230, 166, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+}
+
+/* Заголовок меню */
+.menu-title {
+    font-size: 36px;
+    unity-font-style: bold;
+    color: #3ee6a6;
+    margin-bottom: 12px;
+    unity-text-align: middle-center;
+    text-shadow: 0 2px 8px rgba(62, 230, 166, 0.4);
+}
+
+.connection-status {
+    font-size: 13px;
+    color: #ffcc00;
+    unity-text-align: middle-center;
+    margin-bottom: 24px;
+}
+
+/* Секции меню */
+.menu-section {
+    width: 100%;
+    margin-bottom: 24px;
+    padding: 16px;
+    background-color: rgba(20, 30, 25, 0.6);
+    border-radius: 10px;
+    border-width: 1px;
+    border-color: rgba(62, 230, 166, 0.15);
+}
+
+.section-title {
+    font-size: 16px;
+    color: #aaddaa;
+    unity-font-style: bold;
+    margin-bottom: 12px;
+    unity-text-align: middle-center;
+}
+
+.section-title.small {
+    font-size: 13px;
+    color: #888888;
+}
+
+/* Кнопки меню */
+.menu-button {
+    width: 100%;
+    height: 48px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    unity-font-style: bold;
+    border-radius: 10px;
+    border-width: 0;
+    transition-duration: 0.2s;
+}
+
+.create-button {
+    background-color: #0b9444;
+    color: white;
+}
+
+.create-button:hover {
+    background-color: #0da855;
+    scale: 1.02;
+}
+
+.create-button:active {
+    background-color: #086933;
+    scale: 0.98;
+}
+
+.join-button {
+    background-color: #0b61b9;
+    color: white;
+}
+
+.join-button:hover {
+    background-color: #0d7ae6;
+    scale: 1.02;
+}
+
+.join-button:active {
+    background-color: #054a8c;
+    scale: 0.98;
+}
+
+.ready-button {
+    background-color: #d97706;
+    color: white;
+    height: 52px;
+    font-size: 18px;
+}
+
+.ready-button:hover {
+    background-color: #f59e0b;
+    scale: 1.02;
+}
+
+.ready-button:active {
+    background-color: #b45309;
+    scale: 0.98;
+}
+
+.exit-button {
+    background-color: #b91c1c;
+    color: white;
+    margin-top: 8px;
+}
+
+.exit-button:hover {
+    background-color: #dc2626;
+}
+
+.exit-button:active {
+    background-color: #7f1d1d;
+}
+
+/* Готовность */
+.ready-section {
+    background-color: rgba(217, 119, 6, 0.1);
+    border-color: rgba(217, 119, 6, 0.3);
+}
+
+.ready-label {
+    font-size: 20px;
+    color: #3ee6a6;
+    unity-font-style: bold;
+    unity-text-align: middle-center;
+    margin-bottom: 12px;
+}
+
+/* Debug секция */
+.debug-section {
+    background-color: rgba(50, 50, 50, 0.4);
+    border-color: rgba(100, 100, 100, 0.3);
+}
+
+.player-switch-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.switch-button {
+    width: 60px;
+    height: 44px;
+    font-size: 22px;
+    background-color: #444444;
+    color: white;
+    border-radius: 8px;
+    unity-font-style: bold;
+}
+
+.switch-button:hover {
+    background-color: #555555;
+}
+
+.switch-button:active {
+    background-color: #333333;
+}
+
+.current-player-label {
+    flex-grow: 1;
+    font-size: 20px;
+    unity-font-style: bold;
+    color: #3ee6a6;
+    unity-text-align: middle-center;
+}
+
+.hint-text {
+    font-size: 11px;
+    color: #777777;
+    unity-text-align: middle-center;
+    font-style: italic;
+}
+
+/* Информация о комнате */
+.room-info-section {
+    background-color: rgba(20, 30, 50, 0.5);
+    padding: 12px;
+}
+
+.info-text {
+    font-size: 14px;
+    color: #cccccc;
+    margin-bottom: 4px;
+}
+
+/* Статус */
+.status-label {
+    font-size: 13px;
+    color: #aaaaaa;
+    unity-text-align: middle-center;
+    margin-top: 16px;
+    font-style: italic;
+}
+
+/* ==================== ИГРОВОЙ UI ==================== */
+
+.game-ui {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+/* Панели игроков */
+.player-panel {
+    position: absolute;
+    background: linear-gradient(135deg, rgba(30, 40, 35, 0.9), rgba(20, 30, 25, 0.9));
+    border-radius: 12px;
+    padding: 16px 24px;
+    border-width: 2px;
+    border-color: rgba(62, 230, 166, 0.3);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+.player-top {
+    top: 20px;
+    left: 50%;
+    width: 320px;
+    margin-left: -160px;
+    align-items: center;
+}
+
+.player-left {
+    left: 20px;
+    top: 50%;
+    margin-top: -50px;
+    width: 240px;
+}
+
+.player-right {
+    right: 20px;
+    top: 50%;
+    margin-top: -50px;
+    width: 240px;
+    align-items: flex-end;
+}
+
+.player-name {
+    font-size: 20px;
+    unity-font-style: bold;
+    color: #3ee6a6;
+    margin-bottom: 6px;
+}
+
+.player-card-count {
+    font-size: 15px;
+    color: #aaaaaa;
+    margin-bottom: 6px;
+}
+
+.status-indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #555555;
+    margin-top: 4px;
+}
+
+.status-indicator.active {
+    background-color: #3ee6a6;
+    box-shadow: 0 0 12px rgba(62, 230, 166, 0.8);
+}
+
+/* Селектор номинала */
+.rank-selector {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 340px;
+    background-color: rgba(30, 40, 35, 0.95);
+    border-radius: 12px;
+    padding: 20px;
+    border-width: 2px;
+    border-color: rgba(62, 230, 166, 0.4);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+    z-index: 100;
+}
+
+.rank-selector-title {
+    font-size: 16px;
+    color: #3ee6a6;
+    unity-font-style: bold;
+    margin-bottom: 12px;
+    unity-text-align: middle-center;
+}
+
+.rank-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.rank-button {
+    width: 60px;
+    height: 48px;
+    background-color: #2a3a2f;
+    color: white;
+    border-radius: 8px;
+    font-size: 20px;
+    unity-font-style: bold;
+    border-width: 2px;
+    border-color: rgba(62, 230, 166, 0.2);
+}
+
+.rank-button:hover {
+    background-color: #3a4a3f;
+    border-color: rgba(62, 230, 166, 0.5);
+}
+
+.rank-button.selected {
+    background-color: #0b9444;
+    border-color: #3ee6a6;
+    scale: 1.1;
+}
+
+.cancel-rank-button {
+    width: 100%;
+    height: 40px;
+    background-color: #b91c1c;
+    color: white;
+    border-radius: 8px;
+    unity-font-style: bold;
+}
+
+.cancel-rank-button:hover {
+    background-color: #dc2626;
+}
+
+/* Центр стола */
+.table-center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 560px;
+    height: 280px;
+    margin-left: -280px;
+    margin-top: -140px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.panel-box {
+    width: 260px;
+    height: 260px;
+    background: linear-gradient(135deg, rgba(30, 40, 35, 0.9), rgba(20, 30, 25, 0.85));
+    border-radius: 14px;
+    padding: 20px;
+    border-width: 2px;
+    border-color: rgba(62, 230, 166, 0.25);
+    align-items: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+.panel-title {
+    font-size: 14px;
+    color: #888888;
+    unity-font-style: bold;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+}
+
+.deck-count {
+    font-size: 56px;
+    unity-font-style: bold;
+    color: #3ee6a6;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 8px rgba(62, 230, 166, 0.5);
+}
+
+.panel-button {
+    width: 180px;
+    height: 36px;
+    background-color: #2a3a2f;
+    color: white;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-top: 6px;
+    border-width: 1px;
+    border-color: rgba(62, 230, 166, 0.3);
+}
+
+.panel-button:hover {
+    background-color: #3a4a3f;
+}
+
+.panel-button:active {
+    background-color: #1a2a1f;
+}
+
+.discard-pile {
+    width: 200px;
+    height: 140px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+    border-width: 2px;
+    border-color: rgba(62, 230, 166, 0.2);
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.discard-info {
+    font-size: 14px;
+    color: #666666;
+    unity-text-align: middle-center;
+}
+
+.claimed-rank {
+    font-size: 16px;
+    color: #3ee6a6;
+    unity-font-style: bold;
+}
+
+/* Информация о ходе */
+.turn-info-panel {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    width: 400px;
+    margin-left: -200px;
+    background-color: rgba(30, 40, 35, 0.85);
+    border-radius: 10px;
+    padding: 12px 20px;
+    border-width: 2px;
+    border-color: rgba(62, 230, 166, 0.3);
+    align-items: center;
+}
+
+.current-turn-text {
+    font-size: 18px;
+    color: #3ee6a6;
+    unity-font-style: bold;
+    margin-bottom: 4px;
+}
+
+.game-phase-text {
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+/* Нижняя область */
+.bottom-area {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    width: 92%;
+    margin-left: -46%;
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-end;
+}
+
+/* Секция руки игрока */
+.hand-section {
+    flex-grow: 1;
+    background-color: rgba(20, 30, 25, 0.85);
+    border-radius: 12px;
+    padding: 16px;
+    border-width: 2px;
+    border-color: rgba(62, 230, 166, 0.25);
+}
+
+.hand-title {
+    font-size: 14px;
+    color: #3ee6a6;
+    unity-font-style: bold;
+    margin-bottom: 10px;
+}
+
+.player-hand-scroll {
+    height: 180px;
+    flex-direction: row;
+}
+
+.player-hand-content {
+    flex-direction: row;
+    align-items: center;
+    padding: 4px;
+}
+
+/* Карта */
+.card-element {
+    width: 100px;
+    height: 145px;
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 10px;
+    margin-right: 10px;
+    align-items: center;
+    justify-content: center;
+    unity-font-style: bold;
+    font-size: 24px;
+    border-width: 3px;
+    border-color: rgba(0, 0, 0, 0.15);
+    transition-duration: 0.2s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.card-element:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+}
+
+.card-element.selected {
+    transform: translateY(-20px);
+    border-color: #3ee6a6;
+    border-width: 4px;
+    box-shadow: 0 12px 24px rgba(62, 230, 166, 0.6);
+}
+
+.card-rank {
+    font-size: 28px;
+    unity-font-style: bold;
+    margin-bottom: 8px;
+}
+
+.card-suit {
+    font-size: 36px;
+}
+
+.card-suit.red {
+    color: #dc2626;
+}
+
+.card-suit.black {
+    color: #000000;
+}
+
+/* Секция управления */
+.control-section {
+    width: 320px;
+    background-color: rgba(30, 40, 35, 0.9);
+    border-radius: 12px;
+    padding: 16px;
+    border-width: 2px;
+    border-color: rgba(62, 230, 166, 0.25);
+}
+
+.control-group {
+    margin-bottom: 16px;
+}
+
+.control-group-title {
+    font-size: 12px;
+    color: #888888;
+    unity-font-style: bold;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.control-button {
+    width: 100%;
+    height: 44px;
+    font-size: 15px;
+    unity-font-style: bold;
+    border-radius: 8px;
+    border-width: 0;
+    margin-bottom: 8px;
+}
+
+.draw-button {
+    background-color: #0b61b9;
+    color: white;
+}
+
+.draw-button:hover {
+    background-color: #0d7ae6;
+}
+
+.draw-button:active {
+    background-color: #054a8c;
+}
+
+.play-button {
+    background-color: #0b9444;
+    color: white;
+}
+
+.play-button:hover {
+    background-color: #0da855;
+}
+
+.play-button:active {
+    background-color: #086933;
+}
+
+.menu-button {
+    background-color: #555555;
+    color: white;
+    height: 36px;
+}
+
+.menu-button:hover {
+    background-color: #666666;
+}
+
+/* Кнопки реакции */
+.reaction-buttons {
+    flex-direction: row;
+    gap: 10px;
+}
+
+.reaction-button {
+    flex-grow: 1;
+    height: 50px;
+    font-size: 16px;
+    unity-font-style: bold;
+    border-radius: 8px;
+    border-width: 0;
+}
+
+.challenge-button {
+    background-color: #b91c1c;
+    color: white;
+}
+
+.challenge-button:hover {
+    background-color: #dc2626;
+    scale: 1.05;
+}
+
+.challenge-button:active {
+    background-color: #7f1d1d;
+    scale: 0.95;
+}
+
+.pass-button {
+    background-color: #2a3a2f;
+    color: white;
+}
+
+.pass-button:hover {
+    background-color: #3a4a3f;
+}
+
+.pass-button:active {
+    background-color: #1a2a1f;
+}
+
+/* Статус игры */
+.game-status-label {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.85);
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 10px 16px;
+    border-radius: 8px;
+    border-width: 1px;
+    border-color: rgba(62, 230, 166, 0.3);
+}
+
+/* Индикатор выбранных карт */
+.selected-indicator {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 200px;
+    height: 80px;
+    margin-left: -100px;
+    margin-top: -40px;
+    background-color: rgba(11, 148, 68, 0.95);
+    border-radius: 12px;
+    border-width: 2px;
+    border-color: #3ee6a6;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+}
+
+.selected-count {
+    font-size: 24px;
+    unity-font-style: bold;
+    color: white;
+}

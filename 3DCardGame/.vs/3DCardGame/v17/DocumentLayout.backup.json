@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\aet,g\\UnityProjects\\3DCardGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|C:\\aet,g\\UnityProjects\\3DCardGame\\assets\\scripts\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|C:\\aet,g\\UnityProjects\\3DCardGame\\assets\\scripts\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|c:\\aet,g\\unityprojects\\3dcardgame\\assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|C:\\aet,g\\UnityProjects\\3DCardGame\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|C:\\aet,g\\UnityProjects\\3DCardGame\\assets\\scripts\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|C:\\aet,g\\UnityProjects\\3DCardGame\\assets\\ui\\gameui.uxml||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|solutionrelative:assets\\ui\\gameui.uxml||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|C:\\aet,g\\UnityProjects\\3DCardGame\\assets\\ui\\gameui.uss||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{F76B328F-B7C0-320B-6E2E-D1108DB53C7D}|Assembly-CSharp.csproj|solutionrelative:assets\\ui\\gameui.uss||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Deck.cs",
+              "DocumentMoniker": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\Scripts\\Deck.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Deck.cs",
+              "ToolTip": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\Scripts\\Deck.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Deck.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAmwLgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T04:05:19.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\Scripts\\Card.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Card.cs",
+              "ToolTip": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\Scripts\\Card.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Card.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAmwJgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T04:05:07.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T04:04:54.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameUI.uxml",
+              "DocumentMoniker": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\UI\\GameUI.uxml",
+              "RelativeDocumentMoniker": "Assets\\UI\\GameUI.uxml",
+              "ToolTip": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\UI\\GameUI.uxml",
+              "RelativeToolTip": "Assets\\UI\\GameUI.uxml",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAwwJQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-09T07:47:32.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\Scripts\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UIManager.cs",
+              "ToolTip": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\Scripts\\UIManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UIManager.cs",
+              "ViewState": "AgIAAGMCAAAAAAAAAAAmwHkCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:58:02.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cdbdee54-b399-484b-b763-db2c3393d646}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\Scripts\\MenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MenuController.cs",
+              "ToolTip": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\Scripts\\MenuController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MenuController.cs",
+              "ViewState": "AgIAAJABAAAAAAAAAAAnwKEBAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T10:08:25.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GameUI.uss",
+              "DocumentMoniker": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\UI\\GameUI.uss",
+              "RelativeDocumentMoniker": "Assets\\UI\\GameUI.uss",
+              "ToolTip": "C:\\aet,g\\UnityProjects\\3DCardGame\\Assets\\UI\\GameUI.uss",
+              "RelativeToolTip": "Assets\\UI\\GameUI.uss",
+              "ViewState": "AgIAAK0CAAAAAAAAAAAwwMECAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T07:56:04.708Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

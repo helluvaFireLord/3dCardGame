@@ -1,0 +1,106 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/GameUI.uss?fileID=7433441132597879392&amp;guid=ec7bdbb86e0825b409c6994ecfafc468&amp;type=3#GameUI"/>
+    <ui:VisualElement name="root" class="root" style="width: 0; background-color: rgb(140, 140, 140);">
+        <ui:VisualElement name="gameUI" class="game-ui hidden">
+            <ui:VisualElement name="player2Panel" class="player-panel player-top">
+                <ui:Label name="player2Name" text="Игрок 2" class="player-name"/>
+                <ui:Label name="player2CardCount" text="Карт: 0" class="player-card-count"/>
+                <ui:VisualElement name="player2StatusIndicator" class="status-indicator"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="player3Panel" class="player-panel player-left">
+                <ui:Label name="player3Name" text="Игрок 3" class="player-name"/>
+                <ui:Label name="player3CardCount" text="Карт: 0" class="player-card-count"/>
+                <ui:VisualElement name="player3StatusIndicator" class="status-indicator"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="player4Panel" class="player-panel player-right">
+                <ui:Label name="player4Name" text="Игрок 4" class="player-name"/>
+                <ui:Label name="player4CardCount" text="Карт: 0" class="player-card-count"/>
+                <ui:VisualElement name="player4StatusIndicator" class="status-indicator"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="rankSelector" class="rank-selector hidden">
+                <ui:Label text="Выберите номинал карт:" class="rank-selector-title"/>
+                <ui:VisualElement name="rankGrid" class="rank-grid"/>
+                <ui:Button name="btnCancelRank" text="Отмена" class="cancel-rank-button"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="table-center">
+                <ui:VisualElement name="deckPanel" class="deck-panel panel-box">
+                    <ui:Label text="КОЛОДА" class="panel-title"/>
+                    <ui:Label name="deckCountLabel" text="52" class="deck-count"/>
+                    <ui:Button name="btnShuffleDeck" text="Перемешать" class="panel-button"/>
+                    <ui:Button name="btnDealCards" text="Раздать" class="panel-button"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="discardPanel" class="discard-panel panel-box">
+                    <ui:Label text="СБРОС" class="panel-title"/>
+                    <ui:VisualElement name="discardPile" class="discard-pile">
+                        <ui:Label name="discardInfoLabel" text="Пусто" class="discard-info"/>
+                    </ui:VisualElement>
+                    <ui:Label name="lastClaimedRank" text="—" class="claimed-rank"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="turnInfoPanel" class="turn-info-panel">
+                <ui:Label name="currentTurnLabel" text="Ход: Игрок 1" class="current-turn-text"/>
+                <ui:Label name="gamePhaseLabel" text="Ожидание раздачи" class="game-phase-text"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="bottom-area">
+                <ui:VisualElement class="hand-section">
+                    <ui:Label name="playerHandTitle" text="Ваши карты (0)" class="hand-title"/>
+                    <ui:ScrollView name="playerHandContainer" horizontal-scrolling="True" show-horizontal-scroll="True" show-vertical-scroll="False" class="player-hand-scroll">
+                        <ui:VisualElement name="playerHandContent" class="player-hand-content"/>
+                    </ui:ScrollView>
+                </ui:VisualElement>
+                <ui:VisualElement class="control-section">
+                    <ui:VisualElement class="control-group">
+                        <ui:Label text="Действия" class="control-group-title"/>
+                        <ui:Button name="btnDrawCard" text="Взять из колоды" class="control-button draw-button"/>
+                        <ui:Button name="btnPlayCards" text="Сбросить выбранные" class="control-button play-button"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="control-group">
+                        <ui:Label text="Реакция" class="control-group-title"/>
+                        <ui:VisualElement class="reaction-buttons">
+                            <ui:Button name="btnChallenge" text="Не верю!" class="reaction-button challenge-button"/>
+                            <ui:Button name="btnPass" text="Верю" class="reaction-button pass-button"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="control-group">
+                        <ui:Button name="btnOpenMenu" text="⚙ Меню" class="control-button menu-button"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Label name="gameStatusLabel" text="Ожидание начала игры..." class="game-status-label"/>
+            <ui:VisualElement name="selectedCardsIndicator" class="selected-indicator hidden">
+                <ui:Label name="selectedCountLabel" text="Выбрано: 0" class="selected-count"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="menuUI" class="menu-overlay" style="top: 138px; left: 526px; width: 641px; background-color: rgba(30, 40, 35, 0.95); height: 1114px;">
+        <ui:VisualElement class="menu-container">
+            <ui:Label text="Игра на доверие" class="menu-title"/>
+            <ui:Label name="connectionStatus" text="Подключение..." class="connection-status"/>
+            <ui:VisualElement class="menu-section">
+                <ui:Label text="Многопользовательская игра" class="section-title"/>
+                <ui:Button name="btnCreateRoom" text="Создать комнату" class="menu-button create-button"/>
+                <ui:Button name="btnJoinRoom" text="Присоединиться к комнате" class="menu-button join-button"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="readySection" class="menu-section ready-section">
+                <ui:Label text="Готовность игроков" class="section-title"/>
+                <ui:Label name="readyStatusLabel" text="Готовы: 0 / 4" class="ready-label"/>
+                <ui:Button name="btnReady" text="Я готов!" class="menu-button ready-button" style="text-overflow: ellipsis;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="debugSection" class="menu-section debug-section">
+                <ui:Label text="Тестирование локальных игроков" class="section-title small"/>
+                <ui:VisualElement class="player-switch-container">
+                    <ui:Button name="btnPrevPlayer" text="◀" class="switch-button"/>
+                    <ui:Label name="currentLocalPlayerLabel" text="Игрок 1" class="current-player-label"/>
+                    <ui:Button name="btnNextPlayer" text="▶" class="switch-button"/>
+                </ui:VisualElement>
+                <ui:Label text="Используйте для тестирования на одном ПК" class="hint-text"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="roomInfoSection" class="menu-section room-info-section">
+                <ui:Label name="roomNameLabel" text="Комната: —" class="info-text"/>
+                <ui:Label name="playerCountLabel" text="Игроков: 0 / 4" class="info-text"/>
+            </ui:VisualElement>
+            <ui:Label name="statusLabel" text="Ожидание подключения к серверу..." class="status-label"/>
+            <ui:Button name="btnExitGame" text="Выход из игры" class="menu-button exit-button"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
